@@ -1,0 +1,25 @@
+.container{
+    width: 500px;
+    height: 500px;
+}
+
+.body-text{
+    font-family: "National Park", sans-serif;
+    color:darkgoldenrod;
+}
+
+h1{
+    font-size: 50px;
+    font-weight: bold;;
+}
+
+span{
+    font-size: 15px;
+    font-weight: lighter;
+    opacity: 0.7;
+}
+
+p{
+    font-size: 12px;
+    opacity: 0.6;
+}
